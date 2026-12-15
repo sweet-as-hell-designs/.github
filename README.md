@@ -1,4 +1,4 @@
-Welcome to Sweet As Hell Designs, where bold creativity meets the heartbeat of the streets. Founded by Adam Whitney, our brand is a tribute to the relentless spirit of those who turn challenges into art. Born in the twin cities of Minneapolis and Saint Paul, Sweet As Hell Designs is more than just a brand; it's a lifestyle that embraces the raw, the real, and the unapologetically original.  
+Welcome to Sweet As Hell Designs, where bold creativity meets the heartbeat of the streets. Founded by Adam Whitney, our brand is a tribute to the relentless spirit of those who turn challenges into validations. Born in the twin cities of Minneapolis and Saint Paul, Sweet As Hell Designs is more than just a brand; it's a lifestyle that embraces the raw, the real, and the unapologetically original.  
   
 Our journey began in the heart of the hustle, where survival wasn't just a choice but a necessity. Built from those roots, we've grown into something greater—a celebration of life's truths, expressed through powerful designs and authentic aesthetics. At Sweet As Hell Designs, we don't just create; we curate experiences that resonate with the real world.  
   
